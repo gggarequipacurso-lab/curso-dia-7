@@ -19,6 +19,8 @@
 2. Arriba a la derecha elige el kernel **Curso agentes (.venv)**.
 3. Ejecuta las celdas **en orden**, de arriba abajo, con Mayús+Intro.
 
+Al principio tienes el **recordatorio de la sesión 6**: sus ejercicios ya resueltos y explicados. Ahí no hay que completar nada, solo ejecutar y leer.
+
 ## Cómo hacer un ejercicio
 1. Lee el enunciado y mira el **dibujo**, si lo hay.
 2. Sigue el **paso a paso**: dice exactamente qué tocar.
@@ -30,6 +32,8 @@
 | `✔ … correcto` | Hecho. Pasa al siguiente |
 | `✘ … todavía no. Pista: …` | Sigue la pista. Mientras no lo resuelvas, es normal verlo |
 | Un error largo en rojo | Suele ser que quedan los `...` sin cambiar. Lee la última línea |
+
+Los que dicen **«para casa»** no se hacen en clase: son para practicar después.
 
 ¿Se te resiste uno? Pasa al siguiente: solo dependen de las celdas de clase.
 

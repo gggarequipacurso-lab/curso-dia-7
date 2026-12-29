@@ -74,7 +74,7 @@ code .
 | `ModuleNotFoundError` de una librería | Kernel equivocado (*Select Kernel* > **Curso agentes (.venv)**) o instalada sin el `.venv` activado |
 | VS Code pide instalar `ipykernel` en «Python 3.1x» (*Running cells with … requires the ipykernel package*) | No instales nada: está usando otro Python. Pulsa el nombre del kernel (arriba a la derecha) > *Select Another Kernel* > *Jupyter Kernel* > **Curso agentes (.venv)** (o *Python Environments* > `.venv`) |
 
-## Laboratorio 1 (25 min): el grafo se para y sigue
+## Laboratorio 1 (20 min): el grafo se para y sigue
 **Objetivo:** Ser la persona que decide: parar un expediente, responder que sí y responder que no
 
 Se hace en el cuaderno, con ejercicios cortos que van de menos a más. Cada uno tiene su comprobación: dice ✔ o te da una pista.
@@ -82,7 +82,7 @@ Se hace en el cuaderno, con ejercicios cortos que van de menos a más. Cada uno 
 1. **Ejecuta y mira:** Un expediente que se queda esperando (4 min)
 2. **Cambia un valor:** Abre otro expediente (4 min)
 3. **Completa los huecos:** Responde que sí (5 min)
-4. **Completa los huecos:** Responde en el expediente correcto (5 min)
+4. **Completa los huecos:** Responde en el expediente correcto (5 min, para casa)
 5. **Escríbelo tú:** Ahora responde que no (6 min)
 6. **Reto opcional:** Recorre el álbum de fotos (6 min)
 
