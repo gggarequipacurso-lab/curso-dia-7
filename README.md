@@ -39,6 +39,7 @@ Cada carpeta tiene su `README.md`: para qué sirve, los pasos, qué deberías ve
 | `cuaderno/codigo_sesion07.ipynb` | El código de las diapositivas, listo para ejecutar, y los laboratorios con celdas para resolverlos |
 | `cuaderno/soluciones_sesion07.ipynb` | El mismo cuaderno con los ejercicios resueltos. Míralo después de intentarlo |
 | `practica/expediente.py` | Para ampliar: un expediente que recuerda y se para a preguntar, sin modelo. Funciona sin `.env` |
+| `practica/preguntame.py` | Para probar la parada: el grafo te pregunta y respondes por teclado. Sin modelo; con `banco`, usa el del banco |
 | `practica/herramientas.py` | Para ampliar: tres herramientas pequeñas, probadas una a una, sin modelo |
 | `practica/grafo_aprobacion.py` | Para ampliar: el grafo del banco se para en los reclamos |
 | `practica/agente_herramientas.py` | Para ampliar: un agente que elige y usa las herramientas |
@@ -109,6 +110,7 @@ Con el `.venv` activado, desde la carpeta de este repositorio:
 ```
 cd practica
 python expediente.py
+python preguntame.py
 python herramientas.py
 python grafo_aprobacion.py
 python agente_herramientas.py
